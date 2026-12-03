@@ -1,0 +1,5 @@
+class Solution:
+    def luckyNumbers(self, matrix: list[list[int]]) -> list[int]:
+        minrow = {min(r) for r in matrix}
+        maxcol = {max(c) for c in zip(*matrix)}
+        return list(minrow & maxcol)
